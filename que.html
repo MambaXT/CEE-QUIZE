@@ -1,0 +1,1747 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human Evolution Practice Quiz - CEE</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f7f6;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #2c3e50;
+            margin-top: 40px;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 5px;
+        }
+
+        .question-block {
+            background: #fafafa;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .question-text {
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+
+        .options {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .options li {
+            padding: 5px 10px;
+            margin: 5px 0;
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+
+        .btn-exp {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.9em;
+            margin-top: 10px;
+        }
+
+        .btn-exp:hover {
+            background-color: #2980b9;
+        }
+
+        .explanation {
+            display: none;
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #e8f4f8;
+            border-left: 4px solid #2980b9;
+            font-size: 0.95em;
+        }
+
+        .correct-ans {
+            font-weight: bold;
+            color: #27ae60;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Human Evolution Practice Test (CEE)</h1>
+        <p style="text-align: center; color: #7f8c8d;">Test your knowledge on human origin and evolution. Click the
+            button under each question to check the explanation.</p>
+
+        <h2>Part 1: Important Conceptual Questions</h2>
+
+        <div class="question-block">
+            <div class="question-text">1. Which of the following is considered the closest living relative of modern
+                humans?</div>
+            <ul class="options">
+                <li>A) Gorilla</li>
+                <li>B) Chimpanzee</li>
+                <li>C) Orangutan</li>
+                <li>D) Gibbon</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> DNA hybridization and genetic mapping show that humans share approximately
+                98-99% of their DNA with chimpanzees, making them our closest living evolutionary relatives.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">2. The fossil named 'Lucy' belongs to which hominid species?</div>
+            <ul class="options">
+                <li>A) Australopithecus africanus</li>
+                <li>B) Australopithecus afarensis</li>
+                <li>C) Homo habilis</li>
+                <li>D) Homo erectus</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> 'Lucy' is a 3.2 million-year-old fossil discovered in Ethiopia in 1974,
+                classified scientifically as <em>Australopithecus afarensis</em>.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">3. Bipedal locomotion first evolved in which of the following hominid genera?
+            </div>
+            <ul class="options">
+                <li>A) Homo</li>
+                <li>B) Australopithecus</li>
+                <li>C) Dryopithecus</li>
+                <li>D) Ramapithecus</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> <em>Australopithecus</em> displayed definitive evidence of bipedalism
+                (walking on two legs), which preceded significant brain expansion.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">4. Which hominid is widely recognized as the first to use and control fire?</div>
+            <ul class="options">
+                <li>A) Homo habilis</li>
+                <li>B) Homo erectus</li>
+                <li>C) Homo sapiens</li>
+                <li>D) Australopithecus</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> Archaeological evidence suggests <em>Homo erectus</em> was the first to
+                harness and control fire for cooking, warmth, and protection.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">5. What is the correct chronological order of human evolution (oldest to newest)?
+            </div>
+            <ul class="options">
+                <li>A) Ramapithecus -> Australopithecus -> Homo habilis -> Homo erectus</li>
+                <li>B) Australopithecus -> Ramapithecus -> Homo erectus -> Homo habilis</li>
+                <li>C) Homo habilis -> Homo erectus -> Ramapithecus -> Australopithecus</li>
+                <li>D) Ramapithecus -> Homo habilis -> Australopithecus -> Homo erectus</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Ramapithecus (Miocene) evolved first, followed by Australopithecus, then
+                early tool-making Homo habilis, and subsequently Homo erectus.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">6. The 'Out of Africa' model implies that:</div>
+            <ul class="options">
+                <li>A) All modern humans originated in Africa and migrated to other continents.</li>
+                <li>B) Humans evolved parallelly across Asia, Europe, and Africa.</li>
+                <li>C) Neanderthals are the true ancestors of modern Asians.</li>
+                <li>D) Homo erectus did not leave Africa.</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> This model (Recent African Origin) proposes that modern Homo sapiens arose
+                in Africa around 200,000 years ago and displaced other hominids elsewhere.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">7. Which of the following features is uniquely characteristic of Homo sapiens?
+            </div>
+            <ul class="options">
+                <li>A) Bipedalism</li>
+                <li>B) Well-developed chin</li>
+                <li>C) Tool usage</li>
+                <li>D) Large brow ridges</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> A prominent, bony chin is an exclusive anatomical feature of modern
+                <em>Homo sapiens</em> skulls.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">8. Cranial capacity of Homo erectus was approximately:</div>
+            <ul class="options">
+                <li>A) 650 cc</li>
+                <li>B) 900 cc</li>
+                <li>C) 1400 cc</li>
+                <li>D) 1600 cc</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> <em>Homo erectus</em> had a cranial capacity ranging from roughly 850 cc
+                to 1100 cc (averaging around 900 cc).
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">9. Which hominid first showed burial customs and religious inclinations?</div>
+            <ul class="options">
+                <li>A) Homo erectus</li>
+                <li>B) Homo habilis</li>
+                <li>C) Neanderthal man</li>
+                <li>D) Australopithecus</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> Neanderthals are well-documented to have intentionally buried their dead,
+                often with flowers or tools, showing symbolic thought.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">10. The dryopithecines were primarily:</div>
+            <ul class="options">
+                <li>A) Arboreal and ape-like</li>
+                <li>B) Terrestrial and bipedal</li>
+                <li>C) Cave dwellers</li>
+                <li>D) Carnivorous hunters</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> <em>Dryopithecus</em> were ancient Miocene apes that lived mostly in tree
+                canopies (arboreal) and walked like modern apes.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">11. What anatomical change occurs when the foramen magnum moves to the base of
+                the skull?</div>
+            <ul class="options">
+                <li>A) Increased jaw strength</li>
+                <li>B) Adaptation for quadrupedal walking</li>
+                <li>C) Adaptation for bipedal upright posture</li>
+                <li>D) Enhancement of binocular vision</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> A centrally located foramen magnum balances the skull directly over a
+                vertical spine, facilitating bipedalism.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">12. The most primitive toolmaker among ancestral humans was:</div>
+            <ul class="options">
+                <li>A) Homo habilis</li>
+                <li>B) Homo erectus</li>
+                <li>C) Homo sapiens</li>
+                <li>D) Ramapithecus</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Known as the 'Handy Man', <em>Homo habilis</em> is associated with Oldowan
+                stone tool industries.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">13. Java Man and Peking Man are subspecies of which ancestral human?</div>
+            <ul class="options">
+                <li>A) Homo habilis</li>
+                <li>B) Homo erectus</li>
+                <li>C) Homo neanderthalensis</li>
+                <li>D) Australopithecus boisei</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> Both Java Man (Homo erectus erectus) and Peking Man (Homo erectus
+                pekinensis) are classifications of <em>Homo erectus</em>.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">14. Direct ancestor of Homo sapiens sapiens is thought to be:</div>
+            <ul class="options">
+                <li>A) Homo erectus</li>
+                <li>B) Australopithecus</li>
+                <li>C) Homo habilis</li>
+                <li>D) Neanderthal Man</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> From an evolutionary perspective, <em>Homo erectus</em> gave rise to
+                modern lineages like <em>Homo sapiens</em>.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">15. The "Taung Child" fossil discovered by Raymond Dart belongs to:</div>
+            <ul class="options">
+                <li>A) Australopithecus africanus</li>
+                <li>B) Homo habilis</li>
+                <li>C) Dryopithecus</li>
+                <li>D) Homo erectus</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> The Taung Child fossil, found in South Africa, was the type specimen for
+                <em>Australopithecus africanus</em>.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">16. Cave paintings and art forms were prominently developed first by:</div>
+            <ul class="options">
+                <li>A) Cro-Magnon Man</li>
+                <li>B) Neanderthal Man</li>
+                <li>C) Java Man</li>
+                <li>D) Homo habilis</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Cro-Magnon (early modern humans) excelled in creating complex cave
+                paintings, such as those found in Lascaux, France.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">17. Which epoch is known as the 'Age of Human Evolution'?</div>
+            <ul class="options">
+                <li>A) Miocene</li>
+                <li>B) Pliocene</li>
+                <li>C) Pleistocene</li>
+                <li>D) Holocene</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> Major hominid diversification and the emergence of the genus <em>Homo</em>
+                took place during the Pleistocene epoch.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">18. The character that separates humans from all other primates is:</div>
+            <ul class="options">
+                <li>A) Opposable thumb</li>
+                <li>B) Binocular vision</li>
+                <li>C) True bipedalism with erect posture</li>
+                <li>D) Tool handling capability</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> While other primates use tools or have opposable digits, none possess
+                continuous, obligate upright bipedal posture.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">19. Which genetic marker is strictly tracked to find maternal ancestry in human
+                evolutionary studies?</div>
+            <ul class="options">
+                <li>A) Y-chromosome</li>
+                <li>B) Mitochondrial DNA (mtDNA)</li>
+                <li>C) Autosomal chromosomes</li>
+                <li>D) Ribosomal RNA</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> mtDNA is inherited solely from the mother's egg, allowing tracking of the
+                maternal lineage back to "Mitochondrial Eve".
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">20. What was the approximate cranial capacity of Neanderthals?</div>
+            <ul class="options">
+                <li>A) 900 cc</li>
+                <li>B) 1000 cc</li>
+                <li>C) 1450 cc</li>
+                <li>D) 600 cc</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> Neanderthals had large brains, averaging about 1400-1500 cc, slightly
+                larger than modern humans on average.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">21. The systematic name for 'Handy Man' is:</div>
+            <ul class="options">
+                <li>A) Homo erectus</li>
+                <li>B) Homo habilis</li>
+                <li>C) Homo sapiens</li>
+                <li>D) Australopithecus</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> Homo habilis is translated directly as 'Handy Man' due to its association
+                with early stone tools.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">22. Ramapithecus fossils were initially discovered in which country?</div>
+            <ul class="options">
+                <li>A) India</li>
+                <li>B) Kenya</li>
+                <li>C) South Africa</li>
+                <li>D) Ethiopia</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Ramapithecus fossils were first recovered from the Shivalik Hills in
+                India.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">23. Which of the following shows the dental formula of modern humans?</div>
+            <ul class="options">
+                <li>A) 2.1.2.3 / 2.1.2.3</li>
+                <li>B) 2.1.3.3 / 2.1.3.3</li>
+                <li>C) 1.1.2.3 / 1.1.2.3</li>
+                <li>D) 3.1.4.3 / 3.1.4.3</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Modern humans share the catarrhine primate dental formula of 2 Incisors, 1
+                Canine, 2 Premolars, and 3 Molars per quadrant.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">24. Evolution of agriculture and human settlement began roughly how many years
+                ago?</div>
+            <ul class="options">
+                <li>A) 100,000 years ago</li>
+                <li>B) 50,000 years ago</li>
+                <li>C) 10,000 years ago</li>
+                <li>D) 2,000 years ago</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> The agricultural revolution began near the start of the Holocene epoch,
+                around 10,000 years ago.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">25. Homo erectus fossils from Heidelberg, Germany are referred to as:</div>
+            <ul class="options">
+                <li>A) Heidelberg Man</li>
+                <li>B) Cro-Magnon Man</li>
+                <li>C) Solo Man</li>
+                <li>D) Neanderthal</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Homo heidelbergensis (or Heidelberg Man) is often viewed as a transitional
+                morph between Homo erectus and Homo sapiens/neanderthalensis.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">26. Human evolution is an example of:</div>
+            <ul class="options">
+                <li>A) Divergent evolution</li>
+                <li>B) Convergent evolution</li>
+                <li>C) Parallel evolution</li>
+                <li>D) Retrogressive evolution</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Hominids diverged from a common ancestor shared with modern apes,
+                representing divergent radiative evolution.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">27. Which family does modern man belong to?</div>
+            <ul class="options">
+                <li>A) Hominidae</li>
+                <li>B) Pongidae</li>
+                <li>C) Hylobatidae</li>
+                <li>D) Cercopithecidae</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Humans and their fossil ancestors belong to the family Hominidae (great
+                apes and humans).
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">28. The cranial capacity of modern humans (Homo sapiens sapiens) is roughly:
+            </div>
+            <ul class="options">
+                <li>A) 900 cc</li>
+                <li>B) 1350-1400 cc</li>
+                <li>C) 1600-1800 cc</li>
+                <li>D) 500 cc</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> The average modern human adult cranial volume falls around 1350 to 1400
+                cc.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">29. The brow ridges in Cro-Magnon man were:</div>
+            <ul class="options">
+                <li>A) Large and prominent</li>
+                <li>B) Continuous</li>
+                <li>C) Slight or absent</li>
+                <li>D) Similar to Gorilla</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> Cro-Magnon skulls match modern humans structurally, showing reduced or
+                absent brow ridges compared to Neanderthals or Homo erectus.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">30. Orthognathous face is a characteristic feature of:</div>
+            <ul class="options">
+                <li>A) Homo sapiens sapiens</li>
+                <li>B) Homo erectus</li>
+                <li>C) Australopithecus</li>
+                <li>D) Gorilla</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> An orthognathous (flat, vertical) face is characteristic of modern humans,
+                whereas ancestral primates were prognathous (jutting jaw).
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">31. Simian crease is a trait typically found on the:</div>
+            <ul class="options">
+                <li>A) Skull</li>
+                <li>B) Pelvic bone</li>
+                <li>C) Palm of the hand</li>
+                <li>D) Sole of the foot</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> A single palmar crease (simian crease) is common in non-human primates and
+                occasionally occurs in humans.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">32. The primary cause of human divergence from arboreal life was:</div>
+            <ul class="options">
+                <li>A) Glaciation and decrease in forest covers</li>
+                <li>B) Increase in predatory pressure</li>
+                <li>C) Development of binocular vision</li>
+                <li>D) Population explosion</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Climate shifts caused forests to shrink into open savannas, driving
+                ancestral primates to adopt a terrestrial, bipedal lifestyle.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">33. Shivapithecus fossils closely resemble which living primate?</div>
+            <ul class="options">
+                <li>A) Gorilla</li>
+                <li>B) Chimpanzee</li>
+                <li>C) Orangutan</li>
+                <li>D) Gibbon</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> Anatomical features tie Shivapithecus to the ancestral line of modern
+                Asian great apes (Orangutans).
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">34. Which of the following features indicates bipedal walk?</div>
+            <ul class="options">
+                <li>A) Flat feet</li>
+                <li>B) Bowl-shaped pelvis</li>
+                <li>C) Narrow ilium</li>
+                <li>D) Straight femur</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> A short, wide, bowl-shaped pelvis supports the upper body's weight
+                efficiently during upright walking.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">35. The concept of evolutionary change based on mutations was put forward by:
+            </div>
+            <ul class="options">
+                <li>A) Charles Darwin</li>
+                <li>B) Hugo de Vries</li>
+                <li>C) Jean-Baptiste Lamarck</li>
+                <li>D) Ernst Mayr</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> Hugo de Vries proposed Mutation Theory, stating that evolution proceeds
+                through sudden, large variations.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">36. Homo sapiens neanderthalensis lived primarily in:</div>
+            <ul class="options">
+                <li>A) Africa</li>
+                <li>B) Europe and Near East</li>
+                <li>C) Australia</li>
+                <li>D) South America</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> Neanderthals adapted specifically to cold climates across Europe and
+                Western/Central Asia.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">37. Vestigial organs in humans like the vermiform appendix provide evidence for:
+            </div>
+            <ul class="options">
+                <li>A) Biological evolution from herbivorous ancestors</li>
+                <li>B) Future genetic mutations</li>
+                <li>C) Chemical origin of life</li>
+                <li>D) Lamarckian inheritance</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> The appendix is a vestige of a large cecum used by distant herbivorous
+                ancestors to digest cellulose.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">38. The canine teeth in humans are:</div>
+            <ul class="options">
+                <li>A) Completely absent</li>
+                <li>B) Larger than molars</li>
+                <li>C) Reduced and functional</li>
+                <li>D) Modified into tusks</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> Human canines are reduced compared to other apes, serving a generalist
+                tearing function without overlapping significantly.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">39. The order Primate is divided into two suborders, which are:</div>
+            <ul class="options">
+                <li>A) Prosimii and Anthropoidea</li>
+                <li>B) Monotremata and Marsupialia</li>
+                <li>C) Rodentia and Carnivora</li>
+                <li>D) Hominidae and Pongidae</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Primates are traditionally split into Prosimii (lemurs, tarsiers) and
+                Anthropoidea (monkeys, apes, humans).
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">40. Human chromosome number is 46, whereas the chimpanzee chromosome number is:
+            </div>
+            <ul class="options">
+                <li>A) 44</li>
+                <li>B) 46</li>
+                <li>C) 48</li>
+                <li>D) 50</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> Chimpanzees, gorillas, and orangutans have 48 chromosomes (24 pairs).
+                Human chromosome 2 formed by the fusion of two ancestral chromosomes.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">41. The first hominid fossil discovered from India belongs to:</div>
+            <ul class="options">
+                <li>A) Ramapithecus</li>
+                <li>B) Australopithecus</li>
+                <li>C) Homo erectus (Narmada Man)</li>
+                <li>D) Homo habilis</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> The Narmada Man fossil represents a Homo erectus skull cap, confirming
+                early human migration through central India.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">42. The term 'Prognathous' describes:</div>
+            <ul class="options">
+                <li>A) Jaws protruding forward</li>
+                <li>B) High, flat forehead</li>
+                <li>C) Presence of a chin</li>
+                <li>D) Parallel rows of teeth</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Prognathism refers to a skeletal arrangement where the face/jaws protrude
+                significantly forward from the cranium.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">43. Early tool culture developed by Neanderthal Man is known as:</div>
+            <ul class="options">
+                <li>A) Oldowan</li>
+                <li>B) Acheulean</li>
+                <li>C) Mousterian</li>
+                <li>D) Aurignacian</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> Flake tools made by Neanderthals belong to the distinct Mousterian
+                techno-complex.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">44. Which jaw feature is true for modern humans?</div>
+            <ul class="options">
+                <li>A) U-shaped dental arcade</li>
+                <li>B) Parabolic dental arcade</li>
+                <li>C) Presence of simian shelf</li>
+                <li>D) Diastema present</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> Humans have a rounded, parabolic dental arcade, while non-human apes have
+                a rectangular or U-shaped jaw structure.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">45. 'Diastema' refers to:</div>
+            <ul class="options">
+                <li>A) Gap between teeth</li>
+                <li>B) Hole in occipital bone</li>
+                <li>C) Ridge along the skull</li>
+                <li>D) Fused pelvic bones</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> A diastema is a naturally occurring gap between teeth, often found next to
+                large canines in non-human primates.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">46. The scientific name for modern man was coined by:</div>
+            <ul class="options">
+                <li>A) Charles Darwin</li>
+                <li>B) Jean-Baptiste Lamarck</li>
+                <li>C) Carolus Linnaeus</li>
+                <li>D) Gregor Mendel</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> Carolus Linnaeus classified humans as <em>Homo sapiens</em> in his 1758
+                work Systema Naturae.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">47. Who wrote the book 'The Descent of Man'?</div>
+            <ul class="options">
+                <li>A) Jean-Baptiste Lamarck</li>
+                <li>B) Charles Darwin</li>
+                <li>C) Alfred Russel Wallace</li>
+                <li>D) Thomas Huxley</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> Charles Darwin applied his evolutionary theory to humans explicitly in his
+                1871 book 'The Descent of Man'.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">48. Which fossil form is known as the 'Man of Europe'?</div>
+            <ul class="options">
+                <li>A) Java Man</li>
+                <li>B) Heidelberg Man</li>
+                <li>C) Peking Man</li>
+                <li>D) Cro-Magnon Man</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: D</span><br>
+                <strong>Explanation:</strong> Cro-Magnon fossils were first found in France, establishing them
+                historically as early European modern humans.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">49. The spine of modern humans shows how many distinct curves to support
+                bipedalism?</div>
+            <ul class="options">
+                <li>A) None (straight)</li>
+                <li>B) Two (C-shaped)</li>
+                <li>C) Four (S-shaped)</li>
+                <li>D) One</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> An S-shaped spine with 4 curves acts as a shock absorber for vertical
+                loads during bipedal standing and walking.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">50. Which species is considered transitional between Australopithecus and Homo
+                erectus?</div>
+            <ul class="options">
+                <li>A) Ramapithecus</li>
+                <li>B) Homo habilis</li>
+                <li>C) Homo sapiens</li>
+                <li>D) Dryopithecus</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> <em>Homo habilis</em> shows anatomical traits bridging the primitive
+                features of <em>Australopithecus</em> and the derived features of <em>Homo erectus</em>.
+            </div>
+        </div>
+
+
+        <h2>Part 2: Frequently Repeated CEE Exam Questions</h2>
+
+        <div class="question-block">
+            <div class="question-text">51. The main trend in the evolution of modern humans from ancestral forms was:
+            </div>
+            <ul class="options">
+                <li>A) Progressive narrowing of the pelvis</li>
+                <li>B) Gradual increase in cranial capacity</li>
+                <li>C) Loss of modern binocular vision</li>
+                <li>D) Increasing size of the canine teeth</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> Encephalization, or the systematic increase in relative brain size and
+                cranial volume, is the principal trend throughout human evolution.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">52. Fossil evidence reveals that human evolution originated in:</div>
+            <ul class="options">
+                <li>A) Asia</li>
+                <li>B) Europe</li>
+                <li>C) Africa</li>
+                <li>D) America</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> The earliest hominid fossils (Sahelanthropus, Australopithecus, early
+                Homo) are discovered entirely within Africa.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">53. The correct sequential line of human ancestral lineage is:</div>
+            <ul class="options">
+                <li>A) Dryopithecus -> Australopithecus -> Homo erectus -> Homo sapiens</li>
+                <li>B) Australopithecus -> Dryopithecus -> Homo sapiens -> Homo erectus</li>
+                <li>C) Homo erectus -> Australopithecus -> Dryopithecus -> Homo sapiens</li>
+                <li>D) Dryopithecus -> Homo erectus -> Australopithecus -> Homo sapiens</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> This lists the lineages chronologically from early Miocene apes to modern
+                humans.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">54. Which of these is a vestigial structure in humans?</div>
+            <ul class="options">
+                <li>A) Plica semilunaris (nictitating membrane remnant)</li>
+                <li>B) Segmental muscles of abdomen</li>
+                <li>C) Third molar (wisdom teeth)</li>
+                <li>D) All of the above</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: D</span><br>
+                <strong>Explanation:</strong> The plica semilunaris, abdominal wall muscle segments, and wisdom teeth
+                are all anatomical vestiges in humans.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">55. Which ancestor is otherwise known as 'Peking Man'?</div>
+            <ul class="options">
+                <li>A) Homo erectus pekinensis</li>
+                <li>B) Homo habilis</li>
+                <li>C) Australopithecus robustus</li>
+                <li>D) Homo sapiens neanderthalensis</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Discovered near Beijing (Peking), China, these fossils are classified as a
+                subspecies of <em>Homo erectus</em>.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">56. Ramapithecus is more human-like because of its:</div>
+            <ul class="options">
+                <li>A) Large brain size</li>
+                <li>B) Small canines and semi-erect posture</li>
+                <li>C) Use of fire</li>
+                <li>D) Long prehensile tail</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> Unlike typical Miocene apes, Ramapithecus displayed small canine teeth and
+                dental patterns resembling early hominids.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">57. The primary food habit of Australopithecus was:</div>
+            <ul class="options">
+                <li>A) Exclusively carnivorous</li>
+                <li>B) Herbivorous/Frugivorous (fruits and nuts)</li>
+                <li>C) Cannibalistic</li>
+                <li>D) Scavenging large game carcasses</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> Dental wear patterns suggest that Australopithecines relied mainly on
+                plant matter, seeds, and fruits.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">58. The concept of 'Survival of the Fittest' was formulated by:</div>
+            <ul class="options">
+                <li>A) Herbert Spencer</li>
+                <li>B) Charles Darwin</li>
+                <li>C) Jean-Baptiste Lamarck</li>
+                <li>D) Thomas Malthus</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Herbert Spencer coined the phrase, though Charles Darwin later
+                incorporated it into his books on natural selection.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">59. Neanderthal Man became extinct approximately how many years ago?</div>
+            <ul class="options">
+                <li>A) 30,000-40,000 years ago</li>
+                <li>B) 10,000 years ago</li>
+                <li>C) 500,000 years ago</li>
+                <li>D) 2 million years ago</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Fossil records show Neanderthals disappeared about 40,000 years ago,
+                coinciding with modern Homo sapiens expansions.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">60. The immediate ancestor of Cro-Magnon man is believed to be:</div>
+            <ul class="options">
+                <li>A) Homo erectus</li>
+                <li>B) Australopithecus</li>
+                <li>C) Homo habilis</li>
+                <li>D) Neanderthal Man</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Cro-Magnon represents early Homo sapiens, descended directly from
+                ancestral African Homo erectus populations.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">61. What percentage of DNA do modern humans share with chimpanzees?</div>
+            <ul class="options">
+                <li>A) About 98.8%</li>
+                <li>B) About 75%</li>
+                <li>C) About 50%</li>
+                <li>D) About 90%</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Genome comparisons show nearly 99% sequence identity between humans and
+                chimps.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">62. Which ancestral hominid fossil was discovered in Germany?</div>
+            <ul class="options">
+                <li>A) Homo neanderthalensis</li>
+                <li>B) Australopithecus afarensis</li>
+                <li>C) Homo habilis</li>
+                <li>D) Sinanthropus</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> The first type specimen fossil of Neanderthal Man was discovered in the
+                Neander Valley, Germany.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">63. The phenomenon of sudden recovery of ancestral traits in a newborn is termed:
+            </div>
+            <ul class="options">
+                <li>A) Atavism</li>
+                <li>B) Mutation</li>
+                <li>C) Vestige</li>
+                <li>D) Speciation</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Atavism is the reappearance of an ancestral trait that had been lost
+                through evolution (e.g., a human baby born with a short tail).
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">64. Oldest known fossil ape lineage directly pointing towards hominid lineage is:
+            </div>
+            <ul class="options">
+                <li>A) Dryopithecus</li>
+                <li>B) Proconsul</li>
+                <li>C) Lemur</li>
+                <li>D) Purgatorius</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Dryopithecus is widely viewed as a common stock group from which modern
+                apes and humans split.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">65. The cranial capacity of Homo habilis was:</div>
+            <ul class="options">
+                <li>A) 450-500 cc</li>
+                <li>B) 650-800 cc</li>
+                <li>C) 1000-1200 cc</li>
+                <li>D) 1400 cc</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> Homo habilis brains averaged roughly 650-800 cc, significantly larger than
+                Australopithecus.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">66. Handy man tool making culture is referred to as:</div>
+            <ul class="options">
+                <li>A) Oldowan technology</li>
+                <li>B) Acheulean handaxes</li>
+                <li>C) Levallois flakes</li>
+                <li>D) Neolithic pottery</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Oldowan represents the oldest known stone tool industry, associated with
+                <em>Homo habilis</em>.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">67. The fossil site 'Olduvai Gorge' is located in:</div>
+            <ul class="options">
+                <li>A) South Africa</li>
+                <li>B) Tanzania</li>
+                <li>C) Ethiopia</li>
+                <li>D) Egypt</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> Olduvai Gorge in Tanzania is a crucial site for hominid fossil discoveries
+                by Louis and Mary Leakey.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">68. Homo erectus appeared during which geological epoch?</div>
+            <ul class="options">
+                <li>A) Pliocene</li>
+                <li>B) Miocene</li>
+                <li>C) Pleistocene</li>
+                <li>D) Eocene</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> Homo erectus flourished primarily across the early to mid-Pleistocene
+                epoch.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">69. Which of the following lacks an opposable thumb?</div>
+            <ul class="options">
+                <li>A) Humans</li>
+                <li>B) Chimpanzee</li>
+                <li>C) New World Monkeys</li>
+                <li>D) Old World Monkeys</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> Many New World monkeys possess prehensile tails but lack fully opposable
+                thumbs.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">70. The evolutionary sequence of cranial capacity is:</div>
+            <ul class="options">
+                <li>A) H. habilis < H. erectus < H. sapiens</li>
+                <li>B) H. erectus < H. habilis < H. sapiens</li>
+                <li>C) H. sapiens < H. erectus < H. habilis</li>
+                <li>D) H. habilis < H. sapiens < H. erectus</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Brain volume expanded from ~700 cc (habilis) to ~900 cc (erectus) to ~1350
+                cc (sapiens).
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">71. Cro-Magnon man was:</div>
+            <ul class="options">
+                <li>A) Herbivorous</li>
+                <li>B) Omnivorous hunter-gatherer</li>
+                <li>C) Frugivorous</li>
+                <li>D) Arboreal</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> Cro-Magnon people used sophisticated spears to hunt large game while
+                gathering wild plants.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">72. Human blood groups (ABO system) match closest with:</div>
+            <ul class="options">
+                <li>A) Chimpanzees and Gibbons</li>
+                <li>B) Rhesus Monkeys</li>
+                <li>C) Lemurs</li>
+                <li>D) New World Spider Monkeys</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> The molecular structures of ABO blood antigens match closely between
+                humans and higher apes.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">73. The primary evolutionary driver for loss of body hair in humans was:</div>
+            <ul class="options">
+                <li>A) Sexual selection</li>
+                <li>B) Thermoregulation and sweating in open savannas</li>
+                <li>C) Protection from rain</li>
+                <li>D) Random genetic drift</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> Losing hair allowed effective heat dissipation through sweating as
+                ancestral humans ran in hot savanna ecosystems.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">74. Australopithecus fossils are restricted exclusively to:</div>
+            <ul class="options">
+                <li>A) Africa</li>
+                <li>B) Asia</li>
+                <li>C) Europe</li>
+                <li>D) Australia</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> No <em>Australopithecus</em> fossils have ever been discovered outside the
+                African continent.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">75. The multi-regional model of human evolution states:</div>
+            <ul class="options">
+                <li>A) Modern humans arose from Homo erectus independently in multiple regions.</li>
+                <li>B) Humans evolved on a different planet.</li>
+                <li>C) Humans didn't evolve from apes.</li>
+                <li>D) Neanderthals wiped out modern humans.</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> The multiregional hypothesis claims continuous gene flow linked regional
+                lineages of Homo erectus into modern humans.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">76. Which chromosome underwent fusion to form human chromosome 2?</div>
+            <ul class="options">
+                <li>A) Two ancestral ape chromosomes</li>
+                <li>B) Chromosomes 1 and 3</li>
+                <li>C) X and Y chromosomes</li>
+                <li>D) None</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Human chromosome 2 contains clear telomeric remnants proving the fusion of
+                two separate ancestral ape chromosomes.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">77. The reduction of modern human teeth size is primarily linked to:</div>
+            <ul class="options">
+                <li>A) Introduction of fire and cooking food</li>
+                <li>B) Change to an exclusively liquid diet</li>
+                <li>C) Increased intake of calcium</li>
+                <li>D) Mutation caused by radiation</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Cooking food softened it, reducing the evolutionary selective pressure for
+                large teeth and heavy masticatory jaws.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">78. The earliest hominids walked bipedally but retained what ape-like feature?
+            </div>
+            <ul class="options">
+                <li>A) Curved finger bones for climbing</li>
+                <li>B) Tail</li>
+                <li>C) Very large canine teeth</li>
+                <li>D) Deeply prognathous muzzles</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Early australopithecines spent time on the ground but kept curved fingers
+                suited for climbing trees.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">79. Homo erectus java man was discovered by:</div>
+            <ul class="options">
+                <li>A) Eugene Dubois</li>
+                <li>B) Raymond Dart</li>
+                <li>C) Richard Leakey</li>
+                <li>D) Davidson Black</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Dutch researcher Eugene Dubois discovered Java Man fossils in Trinil,
+                Indonesia in 1891.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">80. The first species to expand out of Africa was:</div>
+            <ul class="options">
+                <li>A) Homo habilis</li>
+                <li>B) Homo erectus</li>
+                <li>C) Australopithecus</li>
+                <li>D) Homo sapiens</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> <em>Homo erectus</em> was the first global hominid, migrating out of
+                Africa into Eurasia.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">81. Language and speech centers (Broca's area) first show distinct development
+                signatures in skulls of:</div>
+            <ul class="options">
+                <li>A) Homo habilis</li>
+                <li>B) Australopithecus</li>
+                <li>C) Dryopithecus</li>
+                <li>D) Ramapithecus</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Endocasts of <em>Homo habilis</a> brains suggest the initial development
+                    of Broca's area for rudimentary communication.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">82. The term hominoid refers to:</div>
+            <ul class="options">
+                <li>A) All apes and humans collectively</li>
+                <li>B) Only bipedal humans</li>
+                <li>C) Prosimians</li>
+                <li>D) New World Monkeys</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Hominoids include lesser apes (gibbons), great apes (chimps, gorillas,
+                orangutans), and humans.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">83. Cro-Magnon man fossils were extracted from rocks of which period?</div>
+            <ul class="options">
+                <li>A) Late Pleistocene</li>
+                <li>B) Early Miocene</li>
+                <li>C) Holocene</li>
+                <li>D) Pliocene</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Cro-Magnons populated Europe during the late Pleistocene glacial phases.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">84. The type of selection that favored modern human brain expansion is:</div>
+            <ul class="options">
+                <li>A) Directional selection</li>
+                <li>B) Stabilizing selection</li>
+                <li>C) Disruptive selection</li>
+                <li>D) Artificial selection</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Directional selection systematically favored individuals with larger
+                brains over hundreds of generations.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">85. The footprint trails found at Laetoli, Tanzania, confirm bipedalism in:</div>
+            <ul class="options">
+                <li>A) Australopithecus afarensis</li>
+                <li>B) Homo erectus</li>
+                <li>C) Homo habilis</li>
+                <li>D) Neanderthals</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> The Laetoli footprints, preserved in volcanic ash 3.6 million years ago,
+                match the feet of <em>Australopithecus afarensis</em>.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">86. Homo erectus fossils found in China are traditionally called:</div>
+            <ul class="options">
+                <li>A) Peking Man</li>
+                <li>B) Java Man</li>
+                <li>C) Heidelberg Man</li>
+                <li>D) Cro-Magnon Man</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> These fossils, found at Zhoukoudian near Beijing, are known as Peking Man.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">87. Molecular homology studies indicate that humans are farthest from:</div>
+            <ul class="options">
+                <li>A) Chimpanzees</li>
+                <li>B) Gorillas</li>
+                <li>C) Rhesus Monkeys</li>
+                <li>D) Gibbons</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> Among the choices, Rhesus monkeys (Old World monkeys) diverged much
+                earlier than any of the listed apes.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">88. An obligate bipedal organism:</div>
+            <ul class="options">
+                <li>A) Must walk on two legs as its primary mode of travel</li>
+                <li>B) Can walk on two legs only temporarily</li>
+                <li>C) Walks on four legs</li>
+                <li>D) Flies using modified limbs</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Modern humans are obligate bipeds; walking upright is our structural,
+                primary mode of locomotion.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">89. Genetic divergence times between human and ape lineages are calculated using:
+            </div>
+            <ul class="options">
+                <li>A) Carbon dating of bones</li>
+                <li>B) Molecular clock hypothesis</li>
+                <li>C) Strata mapping</li>
+                <li>D) Potassium-argon dating</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> The molecular clock uses mutation rates in DNA sequence blocks to estimate
+                when two species shared a common ancestor.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">90. Neanderthal skulls exhibit:</div>
+            <ul class="options">
+                <li>A) High round foreheads</li>
+                <li>B) Low, sloping foreheads and occipital buns</li>
+                <li>C) A prominent sharp chin</li>
+                <li>D) Small, thin brow ridges</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: B</span><br>
+                <strong>Explanation:</strong> Neanderthal skulls are long and low, featuring distinct brow ridges and a
+                prominent bulge at the back called an occipital bun.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">91. Homo erectus was definitely:</div>
+            <ul class="options">
+                <li>A) Bipedal and upright</li>
+                <li>B) Quadrupedal knuckle-walker</li>
+                <li>C) Arboreal climber</li>
+                <li>D) Semi-erect tool user</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Postcranial skeletons of <em>Homo erectus</em> are structurally identical
+                to modern humans below the neck, confirming full upright bipedalism.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">92. The stone tools characterized by teardrop-shaped symmetrical handaxes belong
+                to:</div>
+            <ul class="options">
+                <li>A) Acheulean culture</li>
+                <li>B) Oldowan culture</li>
+                <li>C) Mousterian culture</li>
+                <li>D) Neolithic culture</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Acheulean tool kits, manufactured prominently by <em>Homo erectus</em>,
+                feature advanced bifacial handaxes.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">93. "Lucy" fossil was discovered in which African country?</div>
+            <ul class="options">
+                <li>A) Ethiopia</li>
+                <li>B) Kenya</li>
+                <li>C) South Africa</li>
+                <li>D) Morocco</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Lucy was discovered in the Hadar region of the Awash Valley in Ethiopia.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">94. The largest cranial capacity among fossil hominids belonged to:</div>
+            <ul class="options">
+                <li>A) Homo erectus</li>
+                <li>B) Homo habilis</li>
+                <li>C) Homo neanderthalensis</li>
+                <li>D) Australopithecus africanus</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: C</span><br>
+                <strong>Explanation:</strong> Neanderthals had individual skull sizes accommodating brain volumes up to
+                1600-1700 cc, larger than the modern average.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">95. The non-functional muscles of the external ear in humans are called:</div>
+            <ul class="options">
+                <li>A) Auricular muscles</li>
+                <li>B) Tympanic muscles</li>
+                <li>C) Stapedial muscles</li>
+                <li>D) Occipital muscles</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Extrinsic auricular muscles are vestigial structures in humans, though
+                other primates use them to move their ears toward sounds.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">96. Modern research shows that non-African modern humans carry 1-2% DNA from:
+            </div>
+            <ul class="options">
+                <li>A) Neanderthals</li>
+                <li>B) Australopithecus</li>
+                <li>C) Homo habilis</li>
+                <li>D) Chimpanzees</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Genomic analysis confirms early interbreeding occurred between expanding
+                Homo sapiens and Neanderthals in Eurasia.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">97. Primates possess binocular vision which allows them to:</div>
+            <ul class="options">
+                <li>A) Perceive depth and 3D space</li>
+                <li>B) See in complete darkness</li>
+                <li>C) Detect ultraviolet rays</li>
+                <li>D) Have a 360-degree field of view</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Forward-facing eyes create overlapping visual fields, allowing accurate
+                depth perception (stereoscopic vision).
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">98. The ancestral primate line that led to both humans and apes split during the:
+            </div>
+            <ul class="options">
+                <li>A) Miocene epoch</li>
+                <li>B) Eocene epoch</li>
+                <li>C) Cretaceous period</li>
+                <li>D) Holocene epoch</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> The hominoid-hominid divergence occurred during the Miocene epoch, roughly
+                6 to 8 million years ago.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">99. Which of the following has a flat, non-projecting face?</div>
+            <ul class="options">
+                <li>A) Homo sapiens</li>
+                <li>B) Australopithecus</li>
+                <li>C) Chimpanzee</li>
+                <li>D) Homo erectus</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Modern humans show extreme facial flattening (orthognathism) compared to
+                ancient fossil hominids.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question-text">100. The ultimate source of allelic variation in human populations is:</div>
+            <ul class="options">
+                <li>A) Genetic mutation</li>
+                <li>B) Natural selection</li>
+                <li>C) Geographical isolation</li>
+                <li>D) Hybridization</li>
+            </ul>
+            <button class="btn-exp" onclick="toggleExp(this)">Show Explanation</button>
+            <div class="explanation">
+                <span class="correct-ans">Correct Answer: A</span><br>
+                <strong>Explanation:</strong> Mutation is the fundamental mechanism that generates new genetic alleles,
+                providing the variation upon which natural selection acts.
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function toggleExp(button) {
+            var expDiv = button.nextElementSibling;
+            if (expDiv.style.display === "block") {
+                expDiv.style.display = "none";
+                button.textContent = "Show Explanation";
+            } else {
+                expDiv.style.display = "block";
+                button.textContent = "Hide Explanation";
+            }
+        }
+    </script>
+
+</body>
+
+</html>
